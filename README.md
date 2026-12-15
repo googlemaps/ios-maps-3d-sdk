@@ -8,7 +8,7 @@ This repository contains the Swift package for the
 ## Requirements
 
 -   [Xcode](https://developer.apple.com/xcode/) version 16.0 or later
--   An app targeting iOS 16 or later
+-   An app targeting iOS 17 or later
 -   A Google Maps Platform
     [project](https://developers.google.com/maps/documentation/ios-sdk/cloud-setup)
     with the Maps 3D SDK for iOS enabled.
